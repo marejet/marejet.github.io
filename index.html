@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://images.pexels.com; style-src 'sha256-+5ih8qI5j3v6TkPNM/zN7PE+B4y+EX02R3437XwguK0=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'sha256-CpkLT0PiSALHoPDddqh/nhRgoNrWDUHfT9aXOi9zBsM='; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Ellison Diniz · Allteck Infra">
+<meta name="robots" content="noindex, nofollow">
+<title>Maré Jet · Passeios de Jet Ski · Itaipu e Rio das Ostras</title>
+<meta name="description" content="Passeios de jet ski com condutor habilitado pela Marinha em Itaipu (Niterói) e Rio das Ostras. Tabela de valores, roteiros e convênio com hotéis e pousadas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@300;400;500;600;700&display=swap">
+<style>
+:root{--deep:#04121c;--navy:#071f2e;--sea:#0b3a4f;--teal:#19c3c9;--aqua:#7ff0e8;--sun:#ffc93c;--coral:#ff6b4a;--ink:#eaf6f7;--mut:#9fb9c0;--line:rgba(127,240,232,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.disp{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95;font-weight:400}
+.eyebrow{font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;color:var(--aqua);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:1em 1.6em;border-radius:999px;font-weight:700;font-size:.9rem;letter-spacing:.04em;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.b-sun{background:var(--sun);color:#1b1300;box-shadow:0 10px 30px rgba(255,201,60,.25)}
+.b-ghost{background:rgba(255,255,255,.06);color:var(--ink);border:1px solid rgba(255,255,255,.22)}
+.b-wa{background:#25d366;color:#04210f}
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s}
+header.on{background:rgba(4,18,28,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:Anton,sans-serif;font-size:1.45rem;letter-spacing:.04em}
+.logo i{width:34px;height:34px;border-radius:50%;background:conic-gradient(from 200deg,var(--teal),var(--aqua),var(--sun),var(--teal));display:grid;place-items:center}
+.logo i::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--deep)}
+.logo span{color:var(--sun)}
+.links{display:flex;gap:2rem;font-size:.86rem;font-weight:600;letter-spacing:.06em}
+.links a{opacity:.82;transition:opacity .2s,color .2s}
+.links a:hover{opacity:1;color:var(--aqua)}
+#mb{display:none;background:none;border:0;color:var(--ink);font-size:1.6rem;cursor:pointer}
+#mm{display:none;position:fixed;inset:74px 0 auto 0;background:rgba(4,18,28,.97);padding:1.5rem 6vw 2rem;z-index:49;border-bottom:1px solid var(--line)}
+#mm.op{display:grid;gap:1.1rem;font-weight:600}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:-6%;background:url(https://images.pexels.com/photos/27094858/pexels-photo-27094858.jpeg?auto=compress&cs=tinysrgb&w=1920) center/cover;animation:drift 26s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,28,.35) 0%,rgba(4,18,28,.15) 40%,rgba(4,18,28,.92) 88%,var(--deep) 100%)}
+@keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.12) translate(-2%,-2%)}}
+.hc{position:relative;z-index:2;padding:0 0 9vh}
+.hero h1{font-size:clamp(3.2rem,9.5vw,8.6rem);margin:.9rem 0 1.2rem}
+.hero h1 em{font-style:normal;color:var(--sun);display:block}
+.hero p.lead{max-width:560px;font-size:1.12rem;color:#d4e9ec}
+.cta{display:flex;gap:.9rem;flex-wrap:wrap;margin:2rem 0 2.4rem}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap}
+.chip{font-size:.78rem;font-weight:600;padding:.5em 1em;border-radius:999px;background:rgba(4,18,28,.55);border:1px solid var(--line);backdrop-filter:blur(6px)}
+.chip b{color:var(--aqua)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;z-index:3;height:60px;background:var(--deep);-webkit-mask:radial-gradient(40px 26px at 50% 0,transparent 98%,#000) 0 0/80px 100% repeat-x;mask:radial-gradient(40px 26px at 50% 0,transparent 98%,#000) 0 0/80px 100% repeat-x;animation:wv 9s linear infinite}
+@keyframes wv{to{-webkit-mask-position:80px 0;mask-position:80px 0}}
+/* sections */
+section{padding:110px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.sh h2{font-size:clamp(2.4rem,5.4vw,4.4rem);margin-top:.6rem}
+.sh h2 em{font-style:normal;color:var(--teal)}
+.sh p{max-width:420px;color:var(--mut)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.st{padding:1.8rem;border:1px solid var(--line);border-radius:22px;background:linear-gradient(160deg,rgba(25,195,201,.08),transparent 60%)}
+.st .n{font-family:Anton,sans-serif;font-size:2.6rem;color:var(--sun);line-height:1}
+.st h3{font-size:1.05rem;margin:.8rem 0 .4rem}
+.st p{font-size:.9rem;color:var(--mut)}
+/* prices */
+#valores{background:linear-gradient(180deg,var(--deep),var(--navy) 30%,var(--navy) 70%,var(--deep))}
+.tabs{display:inline-flex;padding:5px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin-bottom:2.4rem}
+.tab{padding:.7em 1.4em;border-radius:999px;border:0;background:none;color:var(--mut);font:600 .86rem Manrope,sans-serif;cursor:pointer;letter-spacing:.04em}
+.tab.on{background:var(--teal);color:#012126}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.pl{position:relative;padding:2rem 1.6rem 1.8rem;border-radius:24px;background:rgba(255,255,255,.035);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s,border-color .35s,background .35s}
+.pl:hover{transform:translateY(-8px);border-color:rgba(127,240,232,.5);background:rgba(25,195,201,.07)}
+.pl.hot{border-color:var(--sun);background:linear-gradient(170deg,rgba(255,201,60,.13),rgba(255,255,255,.03) 55%)}
+.tag{position:absolute;top:-12px;right:18px;background:var(--sun);color:#1b1300;font-size:.68rem;font-weight:800;letter-spacing:.14em;padding:.4em .9em;border-radius:999px;text-transform:uppercase}
+.pl .tm{font-family:Anton,sans-serif;font-size:3.2rem;line-height:1}
+.pl .tm small{font-size:1.1rem;color:var(--mut);margin-left:.2rem}
+.pl h3{font-size:1.02rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua);margin:.5rem 0 1rem}
+.pr{font-size:2rem;font-weight:800;margin-bottom:.2rem}
+.pr sup{font-size:.9rem;font-weight:600;margin-right:.2rem;vertical-align:.7em}
+.pp{font-size:.8rem;color:var(--mut);margin-bottom:1.2rem}
+.pl ul{list-style:none;display:grid;gap:.5rem;font-size:.88rem;color:#cfe2e5;margin-bottom:1.6rem;flex:1}
+.pl li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:.6rem;vertical-align:.12em}
+.pl .btn{justify-content:center;width:100%}
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.ex{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.4rem;border-radius:16px;border:1px dashed var(--line);font-size:.92rem}
+.ex b{color:var(--sun);white-space:nowrap}
+.note{margin-top:1.4rem;font-size:.8rem;color:var(--mut)}
+/* locais */
+.locs{display:grid;grid-template-columns:1fr 1fr .8fr;gap:1.2rem}
+.lc{position:relative;border-radius:26px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end;isolation:isolate}
+.lc .im{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 1.2s;z-index:-2}
+.lc:hover .im{transform:scale(1.07)}
+.lc::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,rgba(4,18,28,.94) 85%);z-index:-1}
+.i1{background-image:url(https://images.pexels.com/photos/38643579/pexels-photo-38643579.jpeg?auto=compress&cs=tinysrgb&w=1100)}
+.i2{background-image:url(https://images.pexels.com/photos/10402468/pexels-photo-10402468.jpeg?auto=compress&cs=tinysrgb&w=1100)}
+.i3{background-image:url(https://images.pexels.com/photos/28123894/pexels-photo-28123894.jpeg?auto=compress&cs=tinysrgb&w=900);filter:grayscale(.6) brightness(.7)}
+.lb{padding:2rem}
+.lb .city{font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sun);font-weight:700}
+.lb h3{font-size:2.6rem;margin:.4rem 0 .8rem}
+.lb p{font-size:.92rem;color:#cfe2e5;margin-bottom:1rem}
+.route{display:flex;flex-wrap:wrap;gap:.4rem}
+.route span{font-size:.74rem;font-weight:600;padding:.35em .8em;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14)}
+/* calc */
+#reserva{position:relative}
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:stretch}
+.box{border:1px solid var(--line);border-radius:26px;padding:2.2rem;background:rgba(255,255,255,.03)}
+.fg{margin-bottom:1.3rem}
+.fg label{display:block;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:.6rem}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}
+.op{padding:.65em 1.1em;border-radius:12px;border:1px solid var(--line);background:none;color:var(--ink);font:600 .88rem Manrope,sans-serif;cursor:pointer;transition:all .2s}
+.op.on{background:var(--teal);color:#012126;border-color:var(--teal)}
+.inp{width:100%;padding:.9em 1em;border-radius:12px;border:1px solid var(--line);background:rgba(4,18,28,.6);color:var(--ink);font:500 .95rem Manrope,sans-serif}
+.inp:focus{outline:2px solid var(--teal);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.sum{display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,var(--sea),var(--navy));border-color:rgba(127,240,232,.3)}
+.sum .tot{font-family:Anton,sans-serif;font-size:4.2rem;line-height:1;color:var(--sun);margin:.6rem 0}
+.sl{display:flex;justify-content:space-between;font-size:.92rem;padding:.55rem 0;border-bottom:1px solid var(--line);color:#cfe2e5}
+.sl b{color:var(--ink)}
+.disc{color:var(--aqua)}
+.send{display:grid;gap:.7rem;margin-top:1.6rem}
+.send .btn{justify-content:center}
+.small{font-size:.78rem;color:var(--mut);margin-top:.9rem}
+/* hotels */
+#hoteis{background:var(--navy)}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.ben{display:grid;gap:1rem}
+.bn{display:flex;gap:1.1rem;padding:1.3rem 1.4rem;border-radius:18px;border:1px solid var(--line);background:rgba(4,18,28,.4)}
+.bn .ic{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(255,201,60,.14);color:var(--sun);font-weight:800}
+.bn h4{font-size:1rem;margin-bottom:.2rem}
+.bn p{font-size:.88rem;color:var(--mut)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0}
+.ti{padding:1.2rem;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);text-align:center}
+.ti b{display:block;font-family:Anton,sans-serif;font-size:2rem;color:var(--teal)}
+.ti span{font-size:.78rem;color:var(--mut)}
+/* safety */
+.saf{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.sf{padding:1.6rem;border-left:3px solid var(--teal);background:rgba(255,255,255,.025);border-radius:0 18px 18px 0}
+.sf h4{margin-bottom:.4rem}
+.sf p{font-size:.9rem;color:var(--mut)}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:1.2rem 0}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::after{content:"+";color:var(--sun);font-size:1.4rem;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:.7rem;font-size:.94rem;max-width:820px}
+/* contact */
+.ct{position:relative;overflow:hidden;border-radius:30px;padding:5rem 3rem;text-align:center;isolation:isolate}
+.ct .im{position:absolute;inset:-10%;background:url(https://images.pexels.com/photos/28409024/pexels-photo-28409024.jpeg?auto=compress&cs=tinysrgb&w=1600) center/cover;z-index:-2}
+.ct::before{content:"";position:absolute;inset:0;background:rgba(4,18,28,.62);z-index:-1}
+.ct h2{font-size:clamp(2.6rem,6vw,5rem)}
+.ct h2 em{font-style:normal;color:var(--sun)}
+.ct p{max-width:520px;margin:1rem auto 2rem;color:#d4e9ec}
+.people{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.pc{display:flex;align-items:center;gap:.9rem;padding:.9rem 1.4rem .9rem .9rem;border-radius:999px;background:rgba(4,18,28,.7);border:1px solid rgba(37,211,102,.45);text-align:left;transition:transform .25s,background .25s}
+.pc:hover{transform:translateY(-3px);background:rgba(37,211,102,.16)}
+.pc .av{width:46px;height:46px;border-radius:50%;background:#25d366;color:#04210f;display:grid;place-items:center;font-weight:800}
+.pc b{display:block}
+.pc span{font-size:.82rem;color:var(--mut)}
+footer{padding:3rem 0 4rem;font-size:.78rem;color:var(--mut);border-top:1px solid var(--line);margin-top:110px}
+.fr{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+/* float wa */
+#fw{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);animation:bob 3s ease-in-out infinite}
+#fw svg{width:30px;height:30px;fill:#04210f}
+@keyframes bob{50%{transform:translateY(-6px)}}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s}
+.js .rv.in{opacity:1;transform:none}
+[hidden]{display:none!important}
+#hoteis h2{font-size:clamp(2.4rem,5vw,4rem);margin:.6rem 0 1rem}
+#hoteis h2 em{font-style:normal;color:var(--teal)}
+.lead2{color:var(--mut);max-width:520px}
+.logo-f{color:var(--ink)}
+.fl{animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:980px){.links{display:none}#mb{display:block}.steps,.plans{grid-template-columns:1fr 1fr}.locs{grid-template-columns:1fr}.lc{min-height:430px}.calc,.hg{grid-template-columns:1fr}.saf,.extras{grid-template-columns:1fr}}
+@media (max-width:560px){section{padding:80px 0}.steps,.plans,.tiers,.row2{grid-template-columns:1fr}.ct{padding:3.5rem 1.4rem}.box{padding:1.6rem}.hdr-btn{display:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap nav">
+<a href="#topo" class="logo"><i></i>MARÉ<span>JET</span></a>
+<nav class="links"><a href="#valores">Valores</a><a href="#locais">Locais</a><a href="#hoteis">Hotéis &amp; Pousadas</a><a href="#seguranca">Segurança</a><a href="#faq">Dúvidas</a></nav>
+<a href="#reserva" class="btn b-sun hdr-btn">Reservar</a>
+<button id="mb" aria-label="Menu">&#9776;</button>
+</div></header>
+<div id="mm"><a href="#valores">Valores</a><a href="#locais">Locais</a><a href="#hoteis">Hotéis &amp; Pousadas</a><a href="#seguranca">Segurança</a><a href="#faq">Dúvidas</a><a href="#reserva">Reservar</a></div>
+
+<section class="hero" id="topo">
+<div class="bg"></div>
+<div class="wrap hc">
+<div class="eyebrow">Temporada de verão 2026/27 · Itaipu · Rio das Ostras</div>
+<h1 class="disp">O verão visto<em>de cima da onda.</em></h1>
+<p class="lead">Passeios de jet ski com condutor habilitado pela Marinha. Você só precisa subir na garupa, sentir o vento e guardar as fotos.</p>
+<div class="cta"><a href="#reserva" class="btn b-sun">Reservar meu passeio &rarr;</a><a href="#valores" class="btn b-ghost">Ver tabela de valores</a></div>
+<div class="chips"><span class="chip"><b>&#9679;</b> Condutor Motonauta (CHA-MTA)</span><span class="chip"><b>&#9679;</b> Colete e briefing inclusos</span><span class="chip"><b>&#9679;</b> Até 2 pessoas por jet</span></div>
+</div>
+<div class="wave"></div>
+</section>
+
+<section id="como"><div class="wrap">
+<div class="sh rv"><div><div class="eyebrow">Como funciona</div><h2 class="disp">Simples como <em>pegar onda</em></h2></div><p>Do WhatsApp até o mar em quatro passos. Sem burocracia e com toda a segurança.</p></div>
+<div class="steps">
+<div class="st rv"><div class="n">01</div><h3>Escolha o passeio</h3><p>Defina o local, o tempo de passeio e quantas pessoas vão.</p></div>
+<div class="st rv"><div class="n">02</div><h3>Confirme no WhatsApp</h3><p>Combinamos data, horário e ponto de encontro de acordo com a maré e o vento.</p></div>
+<div class="st rv"><div class="n">03</div><h3>Briefing de segurança</h3><p>Colete, orientações rápidas e fotos antes de sair.</p></div>
+<div class="st rv"><div class="n">04</div><h3>Mar aberto</h3><p>Você vai na garupa e o condutor habilitado pilota pelo roteiro.</p></div>
+</div>
+</div></section>
+
+<section id="valores"><div class="wrap">
+<div class="sh rv"><div><div class="eyebrow">Tabela de valores</div><h2 class="disp">Escolha o <em>seu tempo</em> no mar</h2></div><p>Os valores são por jet ski, com até 2 passageiros, e já incluem condutor, colete e combustível.</p></div>
+<div class="tabs rv" id="tabs"><button class="tab on" data-l="itaipu">Itaipu · Niterói</button><button class="tab" data-l="ostras">Rio das Ostras</button></div>
+<div class="plans" id="plans"></div>
+<div class="extras rv">
+<div class="ex">Fotos e vídeo do passeio no celular <b>+ R$ 50</b></div>
+<div class="ex">Horário do pôr do sol <b>+ R$ 80</b></div>
+<div class="ex">Hóspede de hotel ou pousada parceira <b>10% OFF</b></div>
+</div>
+<p class="note rv">Valores de lançamento para a temporada, sujeitos a alteração. O roteiro e a duração seguem as condições do mar e as áreas liberadas pela Capitania dos Portos.</p>
+</div></section>
+
+<section id="locais"><div class="wrap">
+<div class="sh rv"><div><div class="eyebrow">Pontos de saída</div><h2 class="disp">Dois mares, <em>dois roteiros</em></h2></div><p>Começamos por dois cartões-postais do estado do Rio. Novos pontos entram ao longo da temporada.</p></div>
+<div class="locs">
+<article class="lc rv"><div class="im i1"></div><div class="lb"><div class="city">Niterói · RJ</div><h3 class="disp">Itaipu</h3><p>Saída da praia de Itaipu, com vista para as ilhas e para o costão de Itacoatiara. Mar de água clara e cenário de cartão-postal.</p><div class="route"><span>Praia de Itaipu</span><span>Vista das Ilhas do Pai e da Mãe</span><span>Costão de Itacoatiara</span><span>Camboinhas</span></div></div></article>
+<article class="lc rv"><div class="im i2"></div><div class="lb"><div class="city">Costa do Sol · RJ</div><h3 class="disp">Rio das Ostras</h3><p>Pelas praias da Costa do Sol, com enseadas calmas, pedras e águas verdes. Ideal para quem está de férias na Região dos Lagos.</p><div class="route"><span>Boca da Barra</span><span>Praia da Tartaruga</span><span>Costa Azul</span><span>Praia do Remanso</span></div></div></article>
+<article class="lc rv"><div class="im i3"></div><div class="lb"><div class="city">Em breve</div><h3 class="disp">Novos pontos</h3><p>Novos destinos chegam ao longo da temporada. Quer o jet ski na sua praia? Fale com a gente.</p><div class="route"><span>Em breve</span></div></div></article>
+</div>
+</div></section>
+
+<section id="reserva"><div class="wrap">
+<div class="sh rv"><div><div class="eyebrow">Reserva</div><h2 class="disp">Monte seu <em>passeio</em></h2></div><p>Monte o passeio, veja o valor na hora e envie o pedido direto no WhatsApp.</p></div>
+<div class="calc">
+<div class="box rv">
+<div class="fg"><label>Local</label><div class="opts" id="o-loc"><button class="op on" data-v="Itaipu (Niterói)">Itaipu · Niterói</button><button class="op" data-v="Rio das Ostras">Rio das Ostras</button></div></div>
+<div class="fg"><label>Tempo de passeio</label><div class="opts" id="o-tm"></div></div>
+<div class="fg"><label>Quantos jet skis</label><div class="opts" id="o-q"><button class="op on" data-v="1">1 jet · até 2 pessoas</button><button class="op" data-v="2">2 jets · até 4 pessoas</button></div></div>
+<div class="fg"><label>Adicionais</label><div class="opts" id="o-x"><button class="op" data-v="foto">Fotos e vídeo +R$ 50</button><button class="op" data-v="sol">Pôr do sol +R$ 80</button><button class="op" data-v="hotel">Sou hóspede parceiro −10%</button></div></div>
+<div class="row2"><div class="fg"><label for="f-nome">Seu nome</label><input class="inp" id="f-nome" placeholder="Nome"></div><div class="fg"><label for="f-data">Data desejada</label><input class="inp" id="f-data" type="date"></div></div>
+<div class="fg" id="g-hotel" hidden><label for="f-hotel">Hotel ou pousada</label><input class="inp" id="f-hotel" placeholder="Onde você está hospedado"></div>
+</div>
+<div class="box sum rv">
+<div><div class="eyebrow">Resumo</div><div class="tot" id="tot">R$ 0</div>
+<div class="sl"><span>Local</span><b id="r-loc"></b></div>
+<div class="sl"><span>Passeio</span><b id="r-tm"></b></div>
+<div class="sl"><span>Jet skis</span><b id="r-q"></b></div>
+<div class="sl"><span>Adicionais</span><b id="r-x">—</b></div>
+<div class="sl disc" id="r-d" hidden><span>Convênio hotel</span><b>−10%</b></div></div>
+<div class="send"><a class="btn b-wa" id="w1" href="https://wa.me/5521964969690" target="_blank" rel="noopener">Enviar para Ellison Diniz</a><a class="btn b-wa" id="w2" href="https://wa.me/5521999668363" target="_blank" rel="noopener">Enviar para Reinaldo Toledo</a><p class="small">A reserva é confirmada pelo WhatsApp, conforme a agenda e as condições do mar. Nenhum pagamento é feito por este site.</p></div>
+</div>
+</div>
+</div></section>
+
+<section id="hoteis"><div class="wrap hg">
+<div class="rv">
+<div class="eyebrow">Convênio</div>
+<h2 class="disp sh2">Hotéis &amp; <em class="ty">pousadas</em> parceiras</h2>
+<p class="lead2">Ofereça aos seus hóspedes a experiência mais pedida do verão sem ter equipamento nem equipe. Nós cuidamos de tudo e a sua pousada ganha em cada reserva.</p>
+<div class="tiers"><div class="ti"><b>10%</b><span>de desconto para o hóspede</span></div><div class="ti"><b>10%</b><span>de comissão por reserva</span></div><div class="ti"><b>0</b><span>custo para aderir</span></div></div>
+<a class="btn b-sun" id="wp" href="https://wa.me/5521964969690" target="_blank" rel="noopener">Quero ser parceiro &rarr;</a>
+</div>
+<div class="ben">
+<div class="bn rv"><div class="ic">QR</div><div><h4>Display de balcão com QR Code</h4><p>O hóspede escaneia o código, faz a reserva e o código da pousada vai junto, automaticamente.</p></div></div>
+<div class="bn rv"><div class="ic">%</div><div><h4>Comissão mensal transparente</h4><p>Relatório das reservas indicadas, com pagamento todo mês.</p></div></div>
+<div class="bn rv"><div class="ic">&#9733;</div><div><h4>Prioridade na agenda</h4><p>Horários reservados para hóspedes parceiros nos fins de semana e feriados.</p></div></div>
+<div class="bn rv"><div class="ic">&#9873;</div><div><h4>Pacotes combinados</h4><p>Hospedagem e passeio no mesmo pacote, para vender no balcão ou no site da pousada.</p></div></div>
+</div>
+</div></section>
+
+<section id="seguranca"><div class="wrap">
+<div class="sh rv"><div><div class="eyebrow">Segurança</div><h2 class="disp">Diversão com <em>responsabilidade</em></h2></div><p>Seguimos as normas da Autoridade Marítima para motos aquáticas.</p></div>
+<div class="saf">
+<div class="sf rv"><h4>Condutor habilitado</h4><p>Todos os passeios são pilotados por motonauta habilitado pela Marinha do Brasil (CHA categoria MTA).</p></div>
+<div class="sf rv"><h4>Equipamento completo</h4><p>Colete salva-vidas para cada passageiro, jet revisado e seguro obrigatório (DPEM) em dia.</p></div>
+<div class="sf rv"><h4>Respeito ao banhista</h4><p>Saída e chegada pelos corredores, longe da faixa de banhistas e nas áreas permitidas.</p></div>
+<div class="sf rv"><h4>Mar em primeiro lugar</h4><p>Com vento forte ou mar agitado, remarcamos o passeio sem custo.</p></div>
+<div class="sf rv"><h4>Crianças</h4><p>Idade mínima e acompanhamento de um responsável, conforme as normas da Marinha.</p></div>
+<div class="sf rv"><h4>Briefing antes de sair</h4><p>Cinco minutos de orientação sobre postura, apoio e sinais combinados.</p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sh rv"><div><div class="eyebrow">Dúvidas</div><h2 class="disp">Perguntas <em>frequentes</em></h2></div></div>
+<div class="rv">
+<details><summary>Preciso ter habilitação para fazer o passeio?</summary><p>Não. Você vai na garupa e quem pilota é o nosso condutor habilitado pela Marinha. Se você tem CHA de motonauta e quer pilotar, consulte a disponibilidade de passeio guiado.</p></details>
+<details><summary>Quantas pessoas cabem em cada jet ski?</summary><p>Até 2 passageiros, além do condutor, respeitando a lotação do fabricante. Para grupos maiores, reserve mais de um jet.</p></details>
+<details><summary>E se o tempo virar?</summary><p>A segurança vem primeiro. Com mar agitado, vento forte ou chuva, remarcamos o passeio sem custo ou devolvemos o valor do sinal.</p></details>
+<details><summary>Vou me molhar?</summary><p>Sim, e essa é a graça. Use roupa de banho, protetor solar e deixe celular e documentos com a nossa equipe ou em bolsa estanque.</p></details>
+<details><summary>Como funciona o pagamento?</summary><p>Um sinal via Pix confirma a reserva e o restante é pago no dia, antes do embarque.</p></details>
+</div>
+</div></section>
+
+<section class="ctw"><div class="wrap">
+<div class="ct rv"><div class="im" id="ctim"></div>
+<div class="eyebrow">Atendimento pelo WhatsApp</div>
+<h2 class="disp">Bora pro <em>mar?</em></h2>
+<p>Fale direto com a gente para reservar, tirar dúvidas ou fechar uma parceria.</p>
+<div class="people">
+<a class="pc" href="https://wa.me/5521964969690?text=Ol%C3%A1%20Ellison!%20Quero%20saber%20sobre%20o%20passeio%20de%20jet%20ski." target="_blank" rel="noopener"><div class="av">ED</div><div><b>Ellison Diniz</b><span>(21) 96496-9690</span></div></a>
+<a class="pc" href="https://wa.me/5521999668363?text=Ol%C3%A1%20Reinaldo!%20Quero%20saber%20sobre%20o%20passeio%20de%20jet%20ski." target="_blank" rel="noopener"><div class="av">RT</div><div><b>Reinaldo Toledo</b><span>(21) 99966-8363</span></div></a>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap fr">
+<div><b class="logo-f">MARÉ JET</b> · Passeios de jet ski · Brasil<br>Imagens ilustrativas. Fotos: SERHAT TUĞ, Vinícius Vieira ft, Jorge Luiz Souza de Araujo, John BS, Edmond Elshani (Pexels).</div>
+<div class="sig">© 2026 Maré Jet · Site assinado por <a href="https://allteck-infra.github.io/" target="_blank" rel="noopener"><b>Ellison Diniz · Allteck Infra</b></a></div>
+</div></footer>
+
+<a id="fw" href="https://wa.me/5521964969690" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4Z"/></svg></a>
+
+<script>
+document.documentElement.classList.add('js');
+const P={
+ itaipu:[{t:15,n:'Batismo',p:180,f:['Primeira experiência','Ida e volta na enseada','Colete e briefing']},{t:30,n:'Clássico',p:350,f:['Orla de Itaipu e Camboinhas','Parada para fotos','Colete e briefing'],hot:1},{t:60,n:'Ilhas',p:600,f:['Vista das ilhas','Costão de Itacoatiara','Parada para mergulho']},{t:120,n:'Expedição',p:1050,f:['Roteiro completo','Duas paradas','Fotos inclusas']}],
+ ostras:[{t:15,n:'Batismo',p:170,f:['Primeira experiência','Enseada protegida','Colete e briefing']},{t:30,n:'Clássico',p:320,f:['Boca da Barra e Tartaruga','Parada para fotos','Colete e briefing'],hot:1},{t:60,n:'Costa do Sol',p:560,f:['Tartaruga a Costa Azul','Pedras e enseadas','Parada para mergulho']},{t:120,n:'Expedição',p:980,f:['Roteiro completo','Duas paradas','Fotos inclusas']}]
+};
+const brl=v=>'R$ '+v.toLocaleString('pt-BR');
+const dur=t=>t<60?t+' min':(t/60)+' h';
+const plans=document.getElementById('plans');
+let cur='itaipu';
+function renderPlans(){plans.innerHTML=P[cur].map((x,i)=>`<div class="pl${x.hot?' hot':''}">${x.hot?'<span class="tag">Mais pedido</span>':''}<div class="tm">${x.t<60?x.t:x.t/60}<small>${x.t<60?'min':(x.t>60?'horas':'hora')}</small></div><h3>${x.n}</h3><div class="pr"><sup>R$</sup>${x.p.toLocaleString('pt-BR')}</div><div class="pp">por jet ski · até 2 pessoas</div><ul>${x.f.map(f=>'<li>'+f+'</li>').join('')}</ul><a href="#reserva" class="btn ${x.hot?'b-sun':'b-ghost'}" data-i="${i}">Reservar</a></div>`).join('');
+ plans.querySelectorAll('a[data-i]').forEach(a=>a.addEventListener('click',()=>{S.loc=cur;S.tm=+a.dataset.i;sync();}));}
+document.querySelectorAll('#tabs .tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#tabs .tab').forEach(x=>x.classList.toggle('on',x===b));cur=b.dataset.l;renderPlans();}));
+renderPlans();
+/* calc */
+const S={loc:'itaipu',tm:1,q:1,x:new Set()};
+const locBtns=[...document.querySelectorAll('#o-loc .op')];
+const tmBox=document.getElementById('o-tm');
+function sync(){
+ locBtns.forEach((b,i)=>b.classList.toggle('on',(i===0)===(S.loc==='itaipu')));
+ tmBox.innerHTML=P[S.loc].map((x,i)=>`<button class="op${i===S.tm?' on':''}" data-i="${i}">${dur(x.t)} · ${x.n}</button>`).join('');
+ tmBox.querySelectorAll('.op').forEach(b=>b.addEventListener('click',()=>{S.tm=+b.dataset.i;sync();}));
+ document.querySelectorAll('#o-q .op').forEach(b=>b.classList.toggle('on',+b.dataset.v===S.q));
+ document.querySelectorAll('#o-x .op').forEach(b=>b.classList.toggle('on',S.x.has(b.dataset.v)));
+ document.getElementById('g-hotel').hidden=!S.x.has('hotel');
+ const pl=P[S.loc][S.tm];
+ let tot=pl.p*S.q;const ex=[];
+ if(S.x.has('foto')){tot+=50*S.q;ex.push('Fotos e vídeo')}
+ if(S.x.has('sol')){tot+=80*S.q;ex.push('Pôr do sol')}
+ if(S.x.has('hotel'))tot=Math.round(tot*.9);
+ const locName=S.loc==='itaipu'?'Itaipu (Niterói)':'Rio das Ostras';
+ document.getElementById('tot').textContent=brl(tot);
+ document.getElementById('r-loc').textContent=locName;
+ document.getElementById('r-tm').textContent=dur(pl.t)+' · '+pl.n;
+ document.getElementById('r-q').textContent=S.q+(S.q>1?' jets (até 4 pessoas)':' jet (até 2 pessoas)');
+ document.getElementById('r-x').textContent=ex.length?ex.join(', '):'—';
+ document.getElementById('r-d').hidden=!S.x.has('hotel');
+ const nome=document.getElementById('f-nome').value.trim();
+ const dt=document.getElementById('f-data').value;
+ const ho=document.getElementById('f-hotel').value.trim();
+ const dtf=dt?dt.split('-').reverse().join('/'):'a combinar';
+ const msg=`Olá! ${nome?'Sou '+nome+'. ':''}Quero reservar um passeio de jet ski:\n• Local: ${locName}\n• Passeio: ${dur(pl.t)} (${pl.n})\n• Jet skis: ${S.q}\n• Adicionais: ${ex.length?ex.join(', '):'nenhum'}\n${S.x.has('hotel')?'• Hóspede parceiro: '+(ho||'informar')+' (10% OFF)\n':''}• Data: ${dtf}\n• Valor estimado: ${brl(tot)}`;
+ const e=encodeURIComponent(msg);
+ document.getElementById('w1').href='https://wa.me/5521964969690?text='+e;
+ document.getElementById('w2').href='https://wa.me/5521999668363?text='+e;
+}
+locBtns.forEach((b,i)=>b.addEventListener('click',()=>{S.loc=i===0?'itaipu':'ostras';sync();}));
+document.querySelectorAll('#o-q .op').forEach(b=>b.addEventListener('click',()=>{S.q=+b.dataset.v;sync();}));
+document.querySelectorAll('#o-x .op').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.v;S.x.has(v)?S.x.delete(v):S.x.add(v);sync();}));
+['f-nome','f-data','f-hotel'].forEach(id=>document.getElementById(id).addEventListener('input',sync));
+sync();
+document.getElementById('wp').href='https://wa.me/5521964969690?text='+encodeURIComponent('Olá! Tenho um hotel/pousada e quero conhecer o convênio de passeios de jet ski.');
+/* nav */
+const hd=document.getElementById('hd');
+const onS=()=>{hd.classList.toggle('on',scrollY>40);const im=document.getElementById('ctim');const r=im.parentElement.getBoundingClientRect();im.style.transform='translateY('+(r.top*-0.08)+'px)';};
+addEventListener('scroll',onS,{passive:true});onS();
+const mm=document.getElementById('mm');
+document.getElementById('mb').addEventListener('click',()=>mm.classList.toggle('op'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('op')));
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=((i%4)*90)+'ms';io.observe(el);});
+</script>
+</body>
+</html>
